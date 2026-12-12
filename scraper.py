@@ -24,7 +24,7 @@ def fetch(path, market):
     url += ("&" if "?" in url else "?") + urlencode({"hl": "en", "gl": market})
     request = Request(url, headers={"User-Agent": "Mozilla/5.0"})
     with urlopen(request, timeout=25) as response:
-        return html.fromstring(response.read())
+        return html.fromstring(response.read(), parser=html.HTMLParser(encoding="utf-8"))
 
 def links(root):
     ids = []
