@@ -1,0 +1,34 @@
+name: Scan Romanian Google Play games
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17,47 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: playstore-ro-scan
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - name: Restore queue and scan one batch
+        run: |
+          python -c "import sqlite3,pathlib; p=pathlib.Path('state.sql'); c=sqlite3.connect('scan.sqlite'); c.executescript(p.read_text()) if p.exists() else None; c.close()"
+          python scraper.py --seed-csv games.csv --request-limit 100 --limit 80 --discovery-limit 12 --delay 1.5
+          python -c "import sqlite3,pathlib; c=sqlite3.connect('scan.sqlite'); pathlib.Path('state.sql').write_text('\n'.join(c.iterdump())+'\n'); c.close()"
+      - name: Save progress
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add games.csv state.sql
+          if ! git diff --cached --quiet; then
+            git commit -m "Update verified games and scan queue"
+            git push
+          fi
