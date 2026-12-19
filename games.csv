@@ -1,7 +1,9 @@
 ﻿app_id,title,developer,category,developer_country,google_play_url
+com.ovilex.flightsim2018,Airplane Flight Simulator EVO,Ovidiu Pop,GAME_SIMULATION,Romania,https://play.google.com/store/apps/details?id=com.ovilex.flightsim2018
 com.atypicalgames.battlesupremacy,Battle Supremacy,Atypical Games,GAME_ACTION,Romania,https://play.google.com/store/apps/details?id=com.atypicalgames.battlesupremacy
 com.CubeSoftware.BattleOfWarships,Battle of Warships: Online,MobileGDC,GAME_ACTION,Romania,https://play.google.com/store/apps/details?id=com.CubeSoftware.BattleOfWarships
 com.Ovilex.BusSimulator2023,Bus Simulator : EVO,Ovidiu Pop,GAME_SIMULATION,Romania,https://play.google.com/store/apps/details?id=com.Ovilex.BusSimulator2023
+com.ovilex.coachbussimulator,Coach Bus Simulator,Ovidiu Pop,GAME_SIMULATION,Romania,https://play.google.com/store/apps/details?id=com.ovilex.coachbussimulator
 com.ply.cookingbigrestaurant,Cooking Big - Restaurant Game,Playful Tap - Cooking Games,GAME_SIMULATION,Romania,https://play.google.com/store/apps/details?id=com.ply.cookingbigrestaurant
 com.trmx.cookingblastrestaurant,Cooking Blast: Restaurant Game,Tremex Games,GAME_SIMULATION,Romania,https://play.google.com/store/apps/details?id=com.trmx.cookingblastrestaurant
 com.ovilex.drivingschool2017,Driving School 2017,Ovidiu Pop,GAME_SIMULATION,Romania,https://play.google.com/store/apps/details?id=com.ovilex.drivingschool2017
@@ -10,13 +12,18 @@ com.ovilex.drivingschoolsimulatorevo,Driving School Simulator : EVO,Ovidiu Pop,G
 com.ovilex.eurotruckdriver2018,Euro Truck Driver 2018,Ovidiu Pop,GAME_SIMULATION,Romania,https://play.google.com/store/apps/details?id=com.ovilex.eurotruckdriver2018
 com.ovilex.eurotruckdriver,European Truck Simulator,Ovidiu Pop,GAME_SIMULATION,Romania,https://play.google.com/store/apps/details?id=com.ovilex.eurotruckdriver
 com.ovilex.farmsimulator24,Farm Life : Harvest Simulator,Ovidiu Pop,GAME_SIMULATION,Romania,https://play.google.com/store/apps/details?id=com.ovilex.farmsimulator24
+com.ovilex.flightcombat,Fighter Jet Combat : Warzone,Ovidiu Pop,GAME_ACTION,Romania,https://play.google.com/store/apps/details?id=com.ovilex.flightcombat
 com.NeverGames.Gridpunk,Gridpunk Battle Royale 3v3 PvP,neverGames,GAME_ACTION,Romania,https://play.google.com/store/apps/details?id=com.NeverGames.Gridpunk
 com.atypicalgames.infinitetankswwtwo,Infinite Tanks WW2,Atypical Games,GAME_ACTION,Romania,https://play.google.com/store/apps/details?id=com.atypicalgames.infinitetankswwtwo
 ro.integramix.twa,Integrame românești Integramix,Ionut Belgun,GAME_WORD,Romania,https://play.google.com/store/apps/details?id=ro.integramix.twa
+com.tecss.joacaloto.ro,Joaca Loto,TEC Software Solutions,GAME_CASINO,Romania,https://play.google.com/store/apps/details?id=com.tecss.joacaloto.ro
 com.lorraine.linktwin_goo,Link Twin,Amber Studio,GAME_PUZZLE,Romania,https://play.google.com/store/apps/details?id=com.lorraine.linktwin_goo
 com.ovilex.policesim2020,Police Simulator : Car Patrol,Ovidiu Pop,GAME_SIMULATION,Romania,https://play.google.com/store/apps/details?id=com.ovilex.policesim2020
 com.atypicalgames.radiationcityfree,Radiation City Free,Atypical Games,GAME_ACTION,Romania,https://play.google.com/store/apps/details?id=com.atypicalgames.radiationcityfree
+com.ovilex.realdrivingsim,Real Driving Simulator,Ovidiu Pop,GAME_SIMULATION,Romania,https://play.google.com/store/apps/details?id=com.ovilex.realdrivingsim
 air.com.lalaplay.rummy45,Rummy 45 - Remi Online,Remi-Online.ro,GAME_BOARD,Romania,https://play.google.com/store/apps/details?id=air.com.lalaplay.rummy45
+com.ovilex.schooldriving3d,School Driving 3D,Ovidiu Pop,GAME_SIMULATION,Romania,https://play.google.com/store/apps/details?id=com.ovilex.schooldriving3d
 com.atypicalgames.sgas,Sky Gamblers: Air Supremacy,Atypical Games,GAME_ACTION,Romania,https://play.google.com/store/apps/details?id=com.atypicalgames.sgas
 com.ovilex.taxisim2019,Taxi Car Simulator : EVO,Ovidiu Pop,GAME_SIMULATION,Romania,https://play.google.com/store/apps/details?id=com.ovilex.taxisim2019
 com.ovilex.trucksimulatorusaevo,Truck Simulator EVO: Drive USA,Ovidiu Pop,GAME_SIMULATION,Romania,https://play.google.com/store/apps/details?id=com.ovilex.trucksimulatorusaevo
+com.ovilex.trucksimulatorusa,Truck Simulator USA : Classic,Ovidiu Pop,GAME_SIMULATION,Romania,https://play.google.com/store/apps/details?id=com.ovilex.trucksimulatorusa
